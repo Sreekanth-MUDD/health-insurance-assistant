@@ -1,0 +1,13 @@
+{
+  "guideline_id": "CG-012",
+  "title": "Clinical Practice Standards: Conservative Therapy & Rehabilitation Documentation",
+  "effective_date": "2025-06-01",
+  "summary": "Defines what constitutes verified active conservative management for orthopedic joint disorders.",
+  "sections": [
+    {
+      "section_id": "CG-012-1",
+      "heading": "Standard for Active Physical Therapy Verification",
+      "content": "To satisfy payer conservative management requirements:\n1. Attendance logs must demonstrate minimum 2 sessions per week under licensed PT supervision.\n2. Progress reports must measure objective functional improvements (e.g., Range of Motion, WOMAC score, Vas Pain Scale).\n3. Duration must reach the threshold specified in medical policy (e.g. 12 weeks for knee joint replacement, 6 months for spinal surgery).\n4. Incomplete treatment (< 75% of required duration) requires physician justification of non-response or intolerance."
+    }
+  ]
+}

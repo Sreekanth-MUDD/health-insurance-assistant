@@ -1,0 +1,23 @@
+{
+  "policy_id": "MP-204",
+  "title": "Lumbar Spine Fusion (Arthrodesis)",
+  "effective_date": "2026-01-01",
+  "plan_type": "XYZ Gold PPO",
+  "specialty": "Orthopedics / Neurosurgery",
+  "cpt_codes": ["22558", "22612"],
+  "icd10_codes": ["M43.16", "M51.26", "M48.06"],
+  "prior_authorization_required": true,
+  "summary": "Establishes medical necessity for lumbar spinal fusion in degenerative disc disease, spondylolisthesis, or spinal stenosis.",
+  "sections": [
+    {
+      "section_id": "MP-204-1",
+      "heading": "1. Medical Necessity Indications",
+      "content": "Lumbar spinal fusion is medically necessary when ALL of the following are met:\n1. Severe intractable radicular pain or neurogenic claudication with severe impairment of daily activities.\n2. Radiographic confirmation: Grade II or higher spondylolisthesis, progressive spinal instability, or spinal stenosis confirmed via MRI/CT within 6 months.\n3. Failure of Conservative Care: Minimum of 6 months of documented non-surgical treatment (physical therapy, NSAIDs, epidural steroid injections) unless rapid progressive neurological deficit (e.g., motor weakness) is present.\n4. Documentation of psychological screening clearing patient for elective major spinal surgery."
+    },
+    {
+      "section_id": "MP-204-2",
+      "heading": "2. Plan Exclusions",
+      "content": "Fusion is non-covered for uncomplicated axial low back pain without instability or radiculopathy, or when active tobacco use is present without documented participation in a smoking cessation program for ≥6 weeks."
+    }
+  ]
+}

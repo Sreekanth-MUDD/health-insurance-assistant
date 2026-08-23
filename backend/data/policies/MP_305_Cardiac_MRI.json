@@ -1,0 +1,23 @@
+{
+  "policy_id": "MP-305",
+  "title": "Cardiac Magnetic Resonance Imaging (CMR)",
+  "effective_date": "2026-01-01",
+  "plan_type": "XYZ Gold PPO",
+  "specialty": "Cardiology",
+  "cpt_codes": ["75561", "75563"],
+  "icd10_codes": ["I42.0", "I40.9", "I25.10"],
+  "prior_authorization_required": true,
+  "summary": "Establishes prior authorization criteria for advanced diagnostic Cardiac MRI.",
+  "sections": [
+    {
+      "section_id": "MP-305-1",
+      "heading": "1. Indications",
+      "content": "Cardiac MRI is covered for:\n1. Assessment of suspected myocarditis or cardiomyopathy when transthoracic echocardiogram (TTE) is inconclusive.\n2. Quantification of myocardial viability prior to revascularization.\n3. Congenital heart disease evaluation."
+    },
+    {
+      "section_id": "MP-305-2",
+      "heading": "2. Absolute Contraindications & Safety Exclusions",
+      "content": "Cardiac MRI is STRICTLY EXCLUDED and NOT COVERED if the patient has a non-MRI compatible cardiac pacemaker, implantable cardioverter-defibrillator (ICD), or metallic ocular foreign body."
+    }
+  ]
+}

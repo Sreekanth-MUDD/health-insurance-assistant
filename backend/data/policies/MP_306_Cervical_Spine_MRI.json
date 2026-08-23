@@ -1,0 +1,23 @@
+{
+  "policy_id": "MP-306",
+  "title": "Magnetic Resonance Imaging (MRI) - Cervical Spine",
+  "effective_date": "2026-02-01",
+  "plan_type": "XYZ Premier HMO / PPO",
+  "specialty": "Radiology / Neurology",
+  "cpt_codes": ["72141", "72142"],
+  "icd10_codes": ["M54.2", "M50.20", "M50.10"],
+  "prior_authorization_required": true,
+  "summary": "Establishes prior authorization criteria for diagnostic MRI of the cervical spine.",
+  "sections": [
+    {
+      "section_id": "MP-306-1",
+      "heading": "1. Indications for Coverage",
+      "content": "Cervical Spine MRI is approved when ANY of the following clinical indicators exist:\n1. Progressive Neurological Deficit: Documented motor weakness, upper extremity radiculopathy, or reflex asymmetry.\n2. Failed Conservative Care: Persistence of severe neck pain radiating to upper extremity despite 6 weeks of conservative therapy (PT, cervical traction, or anti-inflammatory medication).\n3. Red Flag Symptoms: Unexplained fever, history of malignancy, acute trauma, or suspicion of spinal cord compression/myelopathy."
+    },
+    {
+      "section_id": "MP-306-2",
+      "heading": "2. Non-Covered Indications",
+      "content": "Cervical spine MRI is NOT covered for:\n1. Uncomplicated acute neck pain of < 6 weeks duration without neurological deficits.\n2. Routine repeat imaging without new or worsening neurological symptoms."
+    }
+  ]
+}

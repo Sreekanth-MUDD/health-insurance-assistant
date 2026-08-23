@@ -1,0 +1,38 @@
+{
+  "case_id": "CR-7734",
+  "patient_name": "Emily Davis",
+  "age": 45,
+  "gender": "Female",
+  "plan_type": "XYZ Premier HMO / PPO",
+  "member_id": "MEM-773422",
+  "requested_procedure": "Cervical Spine MRI without Contrast",
+  "cpt_code": "72141",
+  "icd10_code": "M54.2",
+  "diagnosis": "Cervicalgia with Right Upper Extremity Radiculopathy",
+  "clinical_history": {
+    "symptom_duration": "8 weeks",
+    "pain_score": "7/10",
+    "functional_limitations": [
+      "Shooting pain radiating down right arm to C6 dermatome",
+      "Decreased right hand grip strength"
+    ],
+    "imaging": {
+      "modality": "Cervical X-Ray",
+      "date": "2026-01-20",
+      "findings": "C5-C6 degenerative disc narrowing without fracture."
+    },
+    "conservative_treatments": [
+      {
+        "type": "Physical Therapy",
+        "duration_weeks": 6,
+        "compliance": "Completed 6 weeks of cervical traction and stabilization",
+        "result": "Persistent radicular pain"
+      },
+      {
+        "type": "Pharmacotherapy",
+        "medications": ["Gabapentin 300mg TID", "Naproxen 500mg BID"],
+        "result": "Partial pain relief"
+      }
+    ]
+  }
+}

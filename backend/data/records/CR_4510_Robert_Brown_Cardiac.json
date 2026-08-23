@@ -1,0 +1,30 @@
+{
+  "case_id": "CR-4510",
+  "patient_name": "Robert Brown",
+  "age": 71,
+  "gender": "Male",
+  "plan_type": "XYZ Gold PPO",
+  "member_id": "MEM-81190",
+  "requesting_physician": "Dr. Elena Rostova, MD (Cardiology)",
+  "facility": "Metro Heart Hospital",
+  "requested_procedure": "Cardiac Magnetic Resonance Imaging (CMR)",
+  "cpt_code": "75561",
+  "icd10_code": "I42.0",
+  "diagnosis": "Dilated cardiomyopathy, non-ischemic",
+  "clinical_history": {
+    "symptom_duration": "5 months dyspnea on exertion and fatigue",
+    "prior_diagnostics": [
+      {
+        "modality": "Transthoracic Echocardiogram (TTE)",
+        "date": "2026-01-15",
+        "findings": "Severely reduced LVEF 25%, poor acoustic window precluding detailed scar analysis."
+      }
+    ],
+    "medical_devices": [
+      {
+        "device_name": "Legacy Dual-Chamber Cardiac Pacemaker (Non-MRI Conditional)",
+        "implant_year": 2018
+      }
+    ]
+  }
+}

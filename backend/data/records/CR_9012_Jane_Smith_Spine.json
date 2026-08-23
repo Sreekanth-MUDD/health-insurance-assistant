@@ -1,0 +1,42 @@
+{
+  "case_id": "CR-9012",
+  "patient_name": "Jane Smith",
+  "age": 62,
+  "gender": "Female",
+  "plan_type": "XYZ Gold PPO",
+  "member_id": "MEM-44182",
+  "requesting_physician": "Dr. Marcus Vance, MD (Neurosurgery)",
+  "facility": "University Spine Institute",
+  "requested_procedure": "Lumbar Spinal Fusion",
+  "cpt_code": "22558",
+  "icd10_code": "M43.16",
+  "diagnosis": "Spondylolisthesis, lumbar region with severe radiculopathy",
+  "clinical_history": {
+    "symptom_duration": "14 months severe intractable L5-S1 radicular pain",
+    "functional_limitations": "Inability to stand >10 minutes; severe bilateral leg pain during walking.",
+    "conservative_treatments": [
+      {
+        "treatment_type": "Physical Therapy",
+        "duration_weeks": 26,
+        "frequency": "2x weekly",
+        "notes": "Completed 6 months of supervised spinal rehab with minimal benefit."
+      },
+      {
+        "treatment_type": "Epidural Steroid Injections",
+        "count": 2,
+        "dates": ["2025-07-12", "2025-10-04"],
+        "outcome": "Temporary relief under 4 weeks"
+      }
+    ],
+    "imaging_reports": [
+      {
+        "modality": "Lumbar Spine MRI",
+        "date": "2026-02-01",
+        "findings": "Grade II anterolisthesis at L5-S1 with marked spinal stenosis and nerve root impingement."
+      }
+    ],
+    "psychological_clearance": true,
+    "tobacco_user": false,
+    "bmi": 26.1
+  }
+}

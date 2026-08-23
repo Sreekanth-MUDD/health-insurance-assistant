@@ -1,0 +1,13 @@
+{
+  "guideline_id": "CG-050",
+  "title": "Clinical Practice Standards: Advanced Imaging & Spine Rehabilitation Protocols",
+  "effective_date": "2025-09-01",
+  "summary": "Clinical criteria for conservative rehabilitation protocols prior to spinal imaging or major joint intervention.",
+  "sections": [
+    {
+      "section_id": "CG-050-1",
+      "heading": "Standard for Cervical and Lumbar Spine Conservative Management",
+      "content": "To satisfy payer conservative care requirements for spinal procedures:\n1. Documentation must confirm at least 6 weeks of active physical therapy or supervised spinal stabilization exercises.\n2. Provider notes must specify patient compliance with home exercise and oral anti-inflammatory or neuropathic pain regimen.\n3. Exception: Red flag symptoms (rapidly progressive motor deficit, myelopathy, bowel/bladder dysfunction) bypass conservative therapy requirements."
+    }
+  ]
+}

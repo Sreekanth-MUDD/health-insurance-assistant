@@ -1,0 +1,28 @@
+{
+  "policy_id": "MP-102",
+  "title": "Total Knee Arthroplasty (TKA / Knee Replacement)",
+  "effective_date": "2026-01-01",
+  "plan_type": "XYZ Gold PPO",
+  "specialty": "Orthopedics",
+  "cpt_codes": ["27447", "27446"],
+  "icd10_codes": ["M17.11", "M17.12", "M17.0"],
+  "prior_authorization_required": true,
+  "summary": "This policy establishes the medical necessity criteria for elective primary total knee arthroplasty (TKA) for individuals with severe osteoarthritis of the knee.",
+  "sections": [
+    {
+      "section_id": "MP-102-1",
+      "heading": "1. Indications & Medical Necessity Criteria",
+      "content": "Primary total knee arthroplasty is considered medically necessary when ALL of the following criteria (A through E) are satisfied:\n\nA. Advanced Knee Joint Disease: Confirmed severe joint space narrowing, subchondral sclerosis, or severe osteophyte formation documented via weight-bearing X-ray or MRI within the last 6 months.\n\nB. Severe Pain & Functional Limitation: Documented severe daily pain interfering with activities of daily living (ADLs) such as walking >100 yards, climbing stairs, or standing >15 minutes.\n\nC. Failure of Non-Surgical Conservative Therapy: Continuation of severe symptoms despite at least 12 consecutive weeks of documented conservative treatment within the last 12 months, including:\n   1. Supervised Physical Therapy (PT) or structured home exercise program for a minimum of 12 weeks.\n   2. Pharmacotherapy (NSAIDs, acetaminophen, or topical analgesics) unless contraindicated.\n   3. At least one intra-articular corticosteroid or hyaluronic acid injection unless medically contraindicated or refused.\n\nD. Provider Eligibility: Procedure must be performed by a board-certified Orthopedic Surgeon in an accredited facility.\n\nE. Age & Weight Factors: Patient age ≥18. Body Mass Index (BMI) should be evaluated; if BMI ≥40, weight management counseling must be documented."
+    },
+    {
+      "section_id": "MP-102-2",
+      "heading": "2. Plan-Specific Exclusions & Limitations",
+      "content": "Procedure is NOT covered under XYZ Gold PPO if any of the following apply:\n1. Active systemic or local knee joint infection.\n2. Incomplete conservative therapy (< 12 weeks of documented PT) without explicit physician documentation explaining medical impossibility/contraindication.\n3. Mild-to-moderate osteoarthritis (Kellgren-Lawrence Grade 1 or 2) without severe functional impairment.\n4. Experimental or unproven biological joint resurfacing techniques."
+    },
+    {
+      "section_id": "MP-102-3",
+      "heading": "3. Required Prior Authorization Documentation",
+      "content": "Submissions must include:\n1. Completed Prior Authorization Request Form.\n2. Physician clinical notes detailing symptom duration and ADL limitations.\n3. Physical Therapy (PT) attendance records and progress notes covering at least 12 weeks.\n4. Official Radiology report of knee X-ray/MRI taken within 6 months.\n5. Operative plan and provider credential verification."
+    }
+  ]
+}

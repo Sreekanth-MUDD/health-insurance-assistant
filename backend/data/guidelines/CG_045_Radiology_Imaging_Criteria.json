@@ -1,0 +1,13 @@
+{
+  "guideline_id": "CG-045",
+  "title": "Clinical Imaging Standards: Recency & Interpretation Requirements",
+  "effective_date": "2025-08-01",
+  "summary": "Establishes timing and structural report requirements for pre-operative diagnostic imaging.",
+  "sections": [
+    {
+      "section_id": "CG-045-1",
+      "heading": "Recency and Modality Criteria",
+      "content": "For major joint replacement or spinal surgery prior authorization:\n1. Radiographic imaging (X-ray, CT, or MRI) must be performed within 6 months prior to the requested procedure date.\n2. Weight-bearing views are mandatory for lower extremity joint assessments (hip, knee, ankle).\n3. Official radiologist signed report must accompany submission; order notes or preliminary impression are insufficient."
+    }
+  ]
+}

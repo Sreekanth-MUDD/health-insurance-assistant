@@ -1,0 +1,23 @@
+{
+  "policy_id": "MP-103",
+  "title": "Total Hip Arthroplasty (THA / Hip Replacement)",
+  "effective_date": "2026-01-01",
+  "plan_type": "XYZ Gold PPO",
+  "specialty": "Orthopedics",
+  "cpt_codes": ["27130", "27125"],
+  "icd10_codes": ["M16.11", "M16.12", "M16.0"],
+  "prior_authorization_required": true,
+  "summary": "Establishes medical necessity criteria for primary total hip arthroplasty (THA) in adults with end-stage osteoarthritis or severe joint disease of the hip.",
+  "sections": [
+    {
+      "section_id": "MP-103-1",
+      "heading": "1. Medical Necessity & Clinical Criteria",
+      "content": "Total Hip Arthroplasty is considered medically necessary when ALL of the following criteria are met:\n\nA. Radiological Evidence: Radiographs or MRI obtained within 6 months demonstrating severe hip joint degeneration (joint space narrowing, subchondral cysts, or osteophytes).\n\nB. Refractory Functional Impairment: Severe hip pain that restricts weight-bearing, gait, or essential activities of daily living (ADLs).\n\nC. Conservative Management Trial: Failed minimum 8 weeks of documented conservative treatment including active physical therapy, NSAIDs/analgesics, and weight management counseling if BMI ≥35.\n\nD. Specialist Referral: Recommended by an orthopedic surgeon."
+    },
+    {
+      "section_id": "MP-103-2",
+      "heading": "2. Exclusions & Disqualifications",
+      "content": "Not covered if:\n1. Active systemic or localized hip infection.\n2. Less than 8 weeks of documented conservative physical therapy without clear clinical documentation of rapid joint collapse.\n3. Asymptomatic or mild hip osteoarthritis."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "CR-8831",
+  "patient_name": "John Doe",
+  "age": 58,
+  "gender": "Male",
+  "plan_type": "XYZ Gold PPO",
+  "member_id": "MEM-99201",
+  "requesting_physician": "Dr. Sarah Jenkins, MD (Board Certified Orthopedic Surgeon)",
+  "facility": "St. Jude Orthopedic Center",
+  "requested_procedure": "Total Knee Arthroplasty (TKA / Knee Replacement)",
+  "cpt_code": "27447",
+  "icd10_code": "M17.11",
+  "diagnosis": "Primary osteoarthritis, right knee",
+  "clinical_history": {
+    "symptom_duration": "18 months of worsening right knee pain",
+    "functional_limitations": "Unable to walk > 50 yards without severe pain. Difficulty climbing stairs and getting out of chair.",
+    "conservative_treatments": [
+      {
+        "treatment_type": "Physical Therapy",
+        "duration_weeks": 8,
+        "frequency": "2x weekly",
+        "provider": "Apex Physical Therapy",
+        "notes": "Patient completed 8 weeks of formal physical therapy. Showed slight pain relief but persistent functional deficits."
+      },
+      {
+        "treatment_type": "Oral Medications",
+        "medication": "Meloxicam 15mg daily",
+        "duration": "6 months",
+        "outcome": "Partial pain relief"
+      },
+      {
+        "treatment_type": "Intra-articular Injection",
+        "type": "Corticosteroid",
+        "date": "2025-11-15",
+        "outcome": "Transient relief for 3 weeks"
+      }
+    ],
+    "imaging_reports": [
+      {
+        "modality": "Weight-bearing X-Ray Right Knee",
+        "date": "2026-01-10",
+        "findings": "Severe right knee tricompartmental joint space narrowing, subchondral sclerosis, and marked osteophyte formation. Grade 4 Kellgren-Lawrence."
+      }
+    ],
+    "bmi": 29.4
+  }
+}

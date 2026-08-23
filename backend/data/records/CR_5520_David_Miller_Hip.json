@@ -1,0 +1,44 @@
+{
+  "case_id": "CR-5520",
+  "patient_name": "David Miller",
+  "age": 62,
+  "gender": "Male",
+  "plan_type": "XYZ Gold PPO",
+  "member_id": "MEM-552011",
+  "requested_procedure": "Total Hip Arthroplasty (Primary)",
+  "cpt_code": "27130",
+  "icd10_code": "M16.11",
+  "diagnosis": "Primary Osteoarthritis of Right Hip",
+  "clinical_history": {
+    "symptom_duration": "14 months",
+    "pain_score": "8/10",
+    "functional_limitations": [
+      "Inability to walk more than 50 yards without severe groin and hip pain",
+      "Difficulty putting on shoes and climbing stairs"
+    ],
+    "imaging": {
+      "modality": "Weight-bearing Right Hip X-Ray",
+      "date": "2026-02-10",
+      "findings": "Severe joint space narrowing, subchondral sclerosis, and large femoral head osteophyte formation."
+    },
+    "conservative_treatments": [
+      {
+        "type": "Physical Therapy",
+        "duration_weeks": 10,
+        "compliance": "Fully compliant (2x per week)",
+        "result": "Minimal pain relief"
+      },
+      {
+        "type": "Pharmacotherapy",
+        "medications": ["Meloxicam 15mg daily", "Acetaminophen 1000mg TID"],
+        "result": "Inadequate relief"
+      },
+      {
+        "type": "Intra-articular Injection",
+        "date": "2025-11-15",
+        "type_injected": "Corticosteroid",
+        "result": "Temporary relief for 3 weeks only"
+      }
+    ]
+  }
+}
